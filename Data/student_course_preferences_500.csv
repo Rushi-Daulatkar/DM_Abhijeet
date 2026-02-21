@@ -1,0 +1,501 @@
+student_id,name,age,interests,current_skills,skill_level,preferred_course_duration,learning_style,budget,career_goal
+STU001,Vihaan Sharma,27,IoT,"Py,css",Beginner,self-paced,Hands-on,0-50,Software Engineer
+STU002,Vivaan Singh,23,"Cloud Computing,Blockchain,IoT","js,SQL,DataAnalysis,excel",Intermediate,90 days,Text,Free,Cybersecurity Analyst
+STU003,Ishaan Joshi,34,"AI,Machine Learning","React.js,Data Analytics",Beginner,90 days,Video,200+,AI Researcher
+STU004,Ishaan Sharma,27,"Cybersecurity,Data Science","Python3,PostgreSQL,ReactJS",,quarter,Video,0-50,Cloud Engineer
+STU005,Shaurya Joshi,31,Cybersecurity,"css,React,Java Script,DataAnalysis",Intermediate,3 months,Video,50-200,Cybersecurity Analyst
+STU006,Aditya Reddy,24,"AI,Mobile Apps,Game Development","SQL,JS,data analysis",Beginner,6 weeks,,200+,Data Scientist
+STU007,Anaya Joshi,32,"Data Science,Web Development,Mobile Apps","sql,Python3,React.js",Intermediate,self-paced,Video,200+,Cybersecurity Analyst
+STU008,Aanya Khan,24,"IoT,Mobile Apps","React,js,Microsoft Excel",Advanced,6 weeks,Text,50-200,ML Engineer
+STU009,Meera Nair,22,"Cybersecurity,AI,Mobile Apps","SQL,excel,css,Java Script",Beginner,self-paced,Interactive,0-50,
+STU010,Anika Gupta,20,Mobile Apps,"React,JS",Advanced,90 days,Text,50-200,Cybersecurity Analyst
+STU011,Ira Iyer,21,"AI,Mobile Apps,Data Science","React.js,MachineLearning,Microsoft Excel",Advanced,quarter,Video,0-50,DevOps Engineer
+STU012,Diya Sharma,34,"Blockchain,Game Development","ML,PostgreSQL,HTML",Beginner,self-paced,Hands-on,0-50,Software Engineer
+STU013,Vivaan Mehta,18,"Machine Learning,Web Development,Data Science","sql,M.L.,ReactJS,data analysis",Advanced,6 weeks,Hands-on,0-50,Game Developer
+STU014,Arjun Mehta,29,Web Development,"React,Python programming,PostgreSQL",Intermediate,self-paced,Interactive,200+,Cloud Engineer
+STU015,Aanya Nair,31,"Cloud Computing,Data Science","Data Analysis,JavaScript,ReactJS",Intermediate,3 months,Interactive,Free,Software Engineer
+STU016,Reyansh Singh,22,"Game Development,Web Development,Machine Learning","CSS,sql,javascript",Beginner,quarter,Interactive,Free,DevOps Engineer
+STU017,Riya Reddy,34,"Mobile Apps,Game Development,Web Development","Microsoft Excel,data analysis,React.js,html",Intermediate,self-paced,Hands-on,200+,Game Developer
+STU018,Reyansh Singh,32,IoT,"JavaScript,MachineLearning,React",Beginner,12 weeks,Hands-on,200+,Full Stack Developer
+STU019,Sai Singh,31,"Machine Learning,IoT","javascript,HTML/CSS",Advanced,self-paced,Text,200+,Web Developer
+STU020,Myra Reddy,27,"Web Development,Cybersecurity,Data Science","excel,React.js,CSS",Beginner,quarter,Video,0-50,Data Scientist
+STU021,Aanya Mehta,18,Cybersecurity,"React.js,Python3,JS,Data Analytics",Intermediate,quarter,Hands-on,50-200,
+STU022,Anika Singh,30,,"Python3,Excel,M.L.,HTML",Advanced,12 weeks,Video,Free,Data Scientist
+STU023,Ishaan Khan,28,"Data Science,Web Development,IoT","MachineLearning,Python,DataAnalysis,MySQL",,3 months,Text,200+,ML Engineer
+STU024,Sai Nair,31,"Blockchain,IoT,Data Science",Java@Script,Advanced,90 days,Hands-on,Free,Software Engineer
+STU025,Sai Khan,34,"Cloud Computing,Data Science","MySQL,PYTHON,Data Analytics,React.js",Beginner,quarter,Video,200+,Cloud Engineer
+STU026,Ira Gupta,22,"AI,Blockchain,Data Science","React.js,DataAnalysis,PostgreSQL,Excel",Intermediate,self-paced,Video,50-200,Data Scientist
+STU027,Diya Singh,27,"IoT,Game Development,Cybersecurity","Data Analysis,Python3",Intermediate,12 weeks,Video,200+,Full Stack Developer
+STU028,Sara Singh,28,"AI,Cloud Computing","JS,React",Intermediate,quarter,Video,Free,AI Researcher
+STU029,Reyansh Patel,32,"Blockchain,Web Development,Data Science","react,css",Intermediate,90 days,Text,50-200,
+STU030,Aditya Khan,21,Mobile Apps,"Python programming,React,M.L.",Beginner,3 months,Interactive,Free,Full Stack Developer
+STU031,Kavya Patel,25,"Data Science,Cybersecurity,Web Development","css,data analysis",Beginner,3 months,Hands-on,0-50,Cybersecurity Analyst
+STU032,Krishna Reddy,32,,"machine learning,React,SQL",Beginner,90 days,Interactive,50-200,Game Developer
+STU033,Krishna Mehta,34,"AI,Data Science,Mobile Apps","Python3,Excel,Data Analytics,react",Intermediate,12 weeks,Interactive,0-50,Cloud Engineer
+STU034,Aarav Singh,28,,"React,Data Analytics",Beginner,12 weeks,,200+,ML Engineer
+STU035,Aarav Iyer,28,Machine Learning,"Microsoft Excel,JS",Intermediate,6 weeks,Interactive,50-200,Web Developer
+STU036,Vivaan Iyer,34,"Blockchain,Mobile Apps,AI","Python3,M.L.",Advanced,3 months,Hands-on,0-50,Software Engineer
+STU037,Aanya Patel,18,Cybersecurity,"MS Excel,Python,Machine Learning",Advanced,90 days,Text,Free,ML Engineer
+STU038,Anaya Joshi,25,IoT,"Python,excel,DataAnalysis,MySQL",Intermediate,quarter,Video,200+,DevOps Engineer
+STU039,Kavya Joshi,25,"Mobile Apps,Data Science","data analysis,Excel,ML",Intermediate,90 days,Interactive,50-200,Cloud Engineer
+STU040,Shaurya Reddy,20,"IoT,Cloud Computing","machine learning,python,JS",Intermediate,quarter,Video,200+,Full Stack Developer
+STU041,Anaya Mehta,23,"Web Development,Blockchain","React.js,Excel",Advanced,12 weeks,Interactive,0-50,DevOps Engineer
+STU042,Reyansh Sharma,27,Mobile Apps,"sql,PYTHON",Intermediate,90 days,Text,0-50,Data Scientist
+STU043,Ishaan Iyer,25,"Game Development,Mobile Apps","react,MySQL,data analysis",Advanced,90 days,Hands-on,200+,Full Stack Developer
+STU044,Ira Iyer,25,"IoT,Cloud Computing,Blockchain","js,ML,Python3",Advanced,self-paced,Video,Free,Data Scientist
+STU045,Meera Nair,200,Web Development,"DataAnalysis,JS,machine learning,React",Beginner,self-paced,Hands-on,200+,Full Stack Developer
+STU046,Sai Joshi,27,"Cloud Computing,Web Development","HTML/CSS,Python programming,data analysis",Beginner,quarter,Hands-on,0-50,
+STU047,Ira Khan,33,AI,"M.L.,Data Analysis",Intermediate,12 weeks,Text,50-200,Game Developer
+STU048,Aditya Nair,34,"Machine Learning,Game Development,Cybersecurity","PostgreSQL,Microsoft Excel",Intermediate,12 weeks,Interactive,0-50,DevOps Engineer
+STU049,Meera Iyer,22,"Web Development,Blockchain,Cybersecurity","Microsoft Excel,Sql,javascript,HTML/CSS",Beginner,3 months,Video,50-200,Web Developer
+STU050,Krishna Iyer,28,"Machine Learning,Web Development","machine learning,javascript",Beginner,3 months,Text,50-200,Game Developer
+STU051,Sai Reddy,33,"Mobile Apps,Data Science","Py,JS,Sql,M.L.",Advanced,3 months,Interactive,0-50,DevOps Engineer
+STU052,Sai Khan,23,"Mobile Apps,Data Science,Cloud Computing",Java@Script,Pro,3 months,Text,200+,Data Scientist
+STU053,Myra Singh,25,"Cloud Computing,Blockchain","HTML/CSS,Py",Beginner,quarter,Hands-on,200+,Cloud Engineer
+STU054,Meera Sharma,34,Machine Learning,"js,PYTHON,Data Analytics,CSS",Advanced,3 months,Video,50-200,Data Scientist
+STU055,Anaya Sharma,25,IoT,"PYTHON,sql,CSS,MS Excel",Beginner,quarter,Video,200+,Data Scientist
+STU056,Sai Sharma,28,"Game Development,AI,Mobile Apps","PostgreSQL,CSS,Data Analysis",Intermediate,self-paced,Hands-on,50-200,Cloud Engineer
+STU057,Sai Khan,24,"Cybersecurity,Web Development,Mobile Apps","excel,SQL",Intermediate,90 days,Interactive,Free,Software Engineer
+STU058,Vihaan Nair,35,"Blockchain,Game Development","Excel,data analysis,python",Beginner,12 weeks,Hands-on,0-50,DevOps Engineer
+STU059,Aditya Mehta,28,"AI,Game Development","DataAnalysis,CSS,React.js",,3 months,Text,50-200,Software Engineer
+STU060,Vihaan Patel,31,"Mobile Apps,IoT,AI","machine learning,DataAnalysis,MySQL",Advanced,quarter,Hands-on,Free,Full Stack Developer
+STU061,Krishna Mehta,22,"Game Development,Blockchain,Cloud Computing","Java Script,Sql",,quarter,Interactive,0-50,Game Developer
+STU062,Shaurya Singh,22,"Game Development,IoT","html,Python programming",Advanced,90 days,Interactive,200+,ML Engineer
+STU063,Vivaan Singh,26,"Cybersecurity,Game Development","Microsoft Excel,Python,Data Analytics",Intermediate,12 weeks,Video,50-200,Cloud Engineer
+STU064,Riya Reddy,20,"Web Development,Cybersecurity","Microsoft Excel,React.js,css,Java Script",Advanced,self-paced,Video,50-200,AI Researcher
+STU065,Vihaan Iyer,33,"Web Development,Cybersecurity","Sql,ML",Intermediate,self-paced,Text,Free,Cloud Engineer
+STU066,Myra Iyer,31,"Machine Learning,Cloud Computing","Machine Learning,Py",Intermediate,12 weeks,Hands-on,0-50,Data Scientist
+STU067,Ishaan Mehta,32,"Game Development,Mobile Apps,Data Science","SQL##,  Python  ",Beginner,quarter,Video,0-50,Game Developer
+STU068,Aditya Reddy,24,Game Development,"Data Analysis,React.js,excel",Intermediate,90 days,Hands-on,200+,Full Stack Developer
+STU069,Aarav Joshi,22,AI,"SQL,ML",Intermediate,12 weeks,Hands-on,0-50,DevOps Engineer
+STU070,Meera Sharma,22,"Web Development,Game Development","js,DataAnalysis,MS Excel",Beginner,90 days,Interactive,50-200,Software Engineer
+STU071,Diya Khan,33,"Mobile Apps,IoT","machine learning,MySQL,Data Analysis",Intermediate,90 days,Video,Free,DevOps Engineer
+STU072,Kavya Joshi,27,"Web Development,AI","javascript,python,css",Advanced,12 weeks,Hands-on,0-50,Cloud Engineer
+STU073,Anaya Patel,25,"Mobile Apps,Game Development","PYTHON,HTML,React",Beginner,12 weeks,Hands-on,0-50,Software Engineer
+STU074,Krishna Mehta,33,IoT,"Data Analytics,React",Intermediate,self-paced,Text,0-50,Full Stack Developer
+STU075,Aarav Joshi,22,"Data Science,Mobile Apps,AI","React.js,M.L.,MySQL",Intermediate,self-paced,Video,Free,Cloud Engineer
+STU076,Ishaan Mehta,30,"Blockchain,AI,Mobile Apps","Microsoft Excel,JS",Advanced,3 months,Hands-on,0-50,
+STU077,Riya Patel,29,"IoT,AI,Game Development","Machine Learning,excel,React",Advanced,self-paced,Interactive,0-50,DevOps Engineer
+STU078,Ishaan Reddy,28,"AI,Blockchain","ReactJS,Microsoft Excel",Advanced,90 days,Video,0-50,Software Engineer
+STU079,Sai Mehta,23,"AI,Mobile Apps","excel,Python programming,Sql",Advanced,6 weeks,Hands-on,0-50,ML Engineer
+STU080,Sara Sharma,34,"Blockchain,Cloud Computing","Python programming,DataAnalysis",Beginner,12 weeks,Interactive,50-200,Game Developer
+STU081,Aanya Singh,-10,"Web Development,Game Development,AI","sql,js",Beginner,90 days,Hands-on,0-50,Data Scientist
+STU082,Arjun Singh,20,"Web Development,IoT,AI","DataAnalysis,html&css",Intermediate,3 months,Interactive,0-50,Cloud Engineer
+STU083,Arjun Reddy,19,IoT,"react,js,Python programming",Beginner,3 months,Interactive,0-50,DevOps Engineer
+STU084,Aarav Singh,26,Blockchain,"DataAnalysis,MS Excel",Intermediate,90 days,Video,0-50,Game Developer
+STU085,Aditya Joshi,25,"Web Development,Cloud Computing,Cybersecurity","DataAnalysis,MS Excel,Python,PostgreSQL",Beginner,6 weeks,Text,Free,Cloud Engineer
+STU086,Sara Gupta,31,"Machine Learning,AI","SQL,Data Analysis,ReactJS",Advanced,3 months,Hands-on,0-50,DevOps Engineer
+STU087,Krishna Gupta,23,Cloud Computing,"MS Excel,SQL",Beginner,self-paced,Interactive,200+,Cloud Engineer
+STU088,Riya Gupta,18,IoT,"data analysis,excel,MySQL",Advanced,6 weeks,Text,200+,Software Engineer
+STU089,Kavya Gupta,23,"Web Development,Cloud Computing,Machine Learning","DataAnalysis,MachineLearning",Pro,quarter,Text,200+,DevOps Engineer
+STU090,Anaya Sharma,27,"IoT,Game Development,AI","ML,HTML/CSS",Advanced,self-paced,Interactive,0-50,Full Stack Developer
+STU091,Diya Patel,18,"Cloud Computing,Web Development","HTML,excel,react,PostgreSQL",Beginner,3 months,Text,Free,Web Developer
+STU092,Arjun Gupta,-5,"Blockchain,Cybersecurity","excel,Python,HTML/CSS",Advanced,12 weeks,Hands-on,50-200,Cybersecurity Analyst
+STU093,Aarav Iyer,27,"Cloud Computing,Blockchain","Dtaa Science,Pythn",Advanced,6 weeks,Video,200+,Cybersecurity Analyst
+STU094,Sai Patel,29,"Web Development,Data Science,Cybersecurity","machine learning,Sql,javascript,Data Analysis",Beginner,3 months,Text,Free,Web Developer
+STU095,Aarav Iyer,22,Cybersecurity,"PostgreSQL,MS Excel",Advanced,self-paced,Text,50-200,DevOps Engineer
+STU096,Diya Reddy,20,"Game Development,Blockchain,Cybersecurity","ReactJS,sql,Python3",Advanced,12 weeks,Interactive,200+,Game Developer
+STU097,Krishna Iyer,25,"Mobile Apps,AI","javascript,Data Analytics,Python programming",Advanced,12 weeks,Hands-on,0-50,Web Developer
+STU098,Ira Sharma,32,"Cloud Computing,Blockchain","machine learning,Java Script",Advanced,12 weeks,Text,0-50,Cybersecurity Analyst
+STU099,Anika Singh,31,Data Science,"MachineLearning,React.js,sql,CSS",Beginner,12 weeks,Hands-on,200+,Web Developer
+STU100,Reyansh Khan,24,"IoT,Mobile Apps,Game Development","Data Analysis,React,Microsoft Excel,ML",Beginner,90 days,Text,200+,Data Scientist
+STU101,Riya Mehta,31,"IoT,Mobile Apps,Machine Learning","Machine Learning,HTML/CSS,JavaScript",Beginner,12 weeks,Text,50-200,Cloud Engineer
+STU102,Shaurya Khan,21,"IoT,Web Development,AI","Python programming,sql,HTML/CSS",Intermediate,self-paced,Video,200+,DevOps Engineer
+STU103,Kavya Khan,21,!!!,"Python3,React,machine learning,SQL",Beginner,90 days,Video,0-50,
+STU104,Aditya Nair,25,Game Development,"React,Data Analytics,Excel,JavaScript",Advanced,6 weeks,Video,0-50,DevOps Engineer
+STU105,Aditya Patel,27,"Mobile Apps,Web Development,IoT","React.js,PYTHON,data analysis,Microsoft Excel",Beginner,quarter,Text,0-50,Data Scientist
+STU106,Ira Sharma,24,,"CSS,MachineLearning",Beginner,quarter,Text,0-50,Game Developer
+STU107,Ira Mehta,28,"IoT,Cloud Computing","Microsoft Excel,Data Analysis,CSS,javascript",Beginner,3 months,Text,200+,Web Developer
+STU108,Reyansh Patel,18,Cybersecurity,"Excel,html&css,python",Beginner,3 months,Hands-on,50-200,ML Engineer
+STU109,Shaurya Joshi,27,"Data Science,Cloud Computing","M.L.,Python,ReactJS",Advanced,90 days,Video,Free,Cloud Engineer
+STU110,Krishna Singh,31,IoT,"react,MySQL",Advanced,self-paced,Interactive,0-50,Full Stack Developer
+STU111,Sai Joshi,35,,"ReactJS,Py",Advanced,90 days,Hands-on,200+,DevOps Engineer
+STU112,Ira Reddy,21,"AI,Data Science","Py,HTML/CSS",Advanced,12 weeks,Interactive,200+,AI Researcher
+STU113,Anika Iyer,21,"Mobile Apps,IoT","Microsoft Excel,Java Script",Beginner,6 weeks,Interactive,Free,Cybersecurity Analyst
+STU114,Vivaan Iyer,32,Blockchain,"excel,Python",Intermediate,self-paced,,200+,ML Engineer
+STU115,Reyansh Singh,21,Cybersecurity,"Excel,React,Data Analytics,html&css",Beginner,self-paced,Video,Free,Full Stack Developer
+STU116,Ira Patel,27,"Cloud Computing,Web Development,IoT","Sql,react,Data Analysis",Advanced,90 days,Interactive,200+,DevOps Engineer
+STU117,Aanya Sharma,34,"Blockchain,Web Development","MySQL,ReactJS,MS Excel",Advanced,12 weeks,Hands-on,Free,Software Engineer
+STU118,Aanya Gupta,23,Data Science,"Java Script,Python programming,react,M.L.",Beginner,quarter,Hands-on,0-50,AI Researcher
+STU119,Vihaan Joshi,23,"Machine Learning,Game Development,Blockchain","JS,M.L.,SQL,react",Advanced,self-paced,Text,50-200,Cloud Engineer
+STU120,Myra Mehta,22,!!!,"ML,Py",Beginner,3 months,Hands-on,200+,Cybersecurity Analyst
+STU121,Aanya Reddy,23,"Web Development,Blockchain","PostgreSQL,HTML/CSS,M.L.",Intermediate,quarter,Text,200+,AI Researcher
+STU122,Arjun Reddy,27,"Cloud Computing,Blockchain,Machine Learning","Microsoft Excel,Data Analysis",Intermediate,12 weeks,Video,200+,Cybersecurity Analyst
+STU123,Aanya Gupta,22,"IoT,Data Science,Mobile Apps","MS Excel,React.js",Beginner,90 days,Video,Free,Game Developer
+STU124,Vivaan Singh,26,"Machine Learning,Data Science","JS,MS Excel",Pro,12 weeks,Text,0-50,Game Developer
+STU125,Arjun Sharma,25,"AI,Blockchain","js,HTML,React.js",Advanced,quarter,Interactive,50-200,Web Developer
+STU126,Kavya Khan,24,"Game Development,IoT","ML,Data Analysis",Advanced,6 weeks,Text,Free,Cybersecurity Analyst
+STU127,Reyansh Nair,33,blahblah,"React,Py",Beginner,3 months,Text,Free,Software Engineer
+STU128,Kavya Sharma,31,"AI,Blockchain,Mobile Apps","Excel,ML,html&css,Sql",Advanced,quarter,Hands-on,Free,Cybersecurity Analyst
+STU129,Aditya Mehta,18,!!!,"html&css,JavaScript",Intermediate,12 weeks,,Free,Software Engineer
+STU130,Meera Joshi,5,AI,"PostgreSQL,JavaScript",Intermediate,90 days,Text,200+,Cybersecurity Analyst
+STU131,Kavya Iyer,29,Cybersecurity,"css,Python3",Advanced,self-paced,Video,0-50,AI Researcher
+STU132,Diya Khan,35,Game Development,"React.js,SQL,MachineLearning,Microsoft Excel",Advanced,self-paced,Interactive,50-200,Full Stack Developer
+STU133,Kavya Reddy,29,"Cybersecurity,Game Development","html&css,MachineLearning",Beginner,self-paced,Text,200+,Web Developer
+STU134,Aanya Gupta,25,"Data Science,Machine Learning","Microsoft Excel,javascript,DataAnalysis,Py",Beginner,6 weeks,Text,Free,Software Engineer
+STU135,Ira Sharma,23,Cybersecurity,"Python programming,react",Beginner,12 weeks,Interactive,Free,ML Engineer
+STU136,Meera Reddy,32,,"MySQL,Microsoft Excel",Advanced,3 months,Interactive,Free,Cloud Engineer
+STU137,Sai Patel,20,"Cybersecurity,IoT,AI","MS Excel,SQL,JavaScript,React.js",Intermediate,12 weeks,Text,0-50,Cloud Engineer
+STU138,Diya Gupta,26,"Blockchain,Cybersecurity","react,excel,javascript",Advanced,6 weeks,Text,0-50,Full Stack Developer
+STU139,Shaurya Khan,24,"Machine Learning,Blockchain,Game Development","machine learning,python,DataAnalysis,JavaScript",Beginner,6 weeks,Hands-on,200+,ML Engineer
+STU140,Meera Mehta,24,Data Science,"react,Py,html",Intermediate,3 months,Interactive,50-200,DevOps Engineer
+STU141,Arjun Reddy,25,"Web Development,Game Development",SQl,Beginner,90 days,Text,0-50,DevOps Engineer
+STU142,Anika Nair,30,"Web Development,Mobile Apps,Cybersecurity","python,machine learning,CSS,Data Analysis",Beginner,12 weeks,Hands-on,0-50,Game Developer
+STU143,Reyansh Reddy,25,"Blockchain,Cloud Computing,AI","Excel,React,PostgreSQL",Intermediate,3 months,Video,200+,Cloud Engineer
+STU144,Reyansh Joshi,18,Mobile Apps,"MS Excel,HTML",Intermediate,6 weeks,Text,50-200,ML Engineer
+STU145,Aarav Khan,32,"Game Development,Cloud Computing,Web Development","M.L.,React.js,Sql",Beginner,90 days,Video,50-200,Web Developer
+STU146,Reyansh Nair,29,AI,"JavaScript,sql",Beginner,12 weeks,Hands-on,200+,Cybersecurity Analyst
+STU147,Myra Reddy,33,Cybersecurity,"Microsoft Excel,MachineLearning,react,CSS",Advanced,6 weeks,Interactive,50-200,Software Engineer
+STU148,Shaurya Joshi,18,Blockchain,"python,M.L.,JavaScript,ReactJS",Intermediate,12 weeks,Text,50-200,Software Engineer
+STU149,Shaurya Joshi,19,"Blockchain,Web Development,Game Development","javascript,Data Analysis,excel,Sql",Advanced,12 weeks,Text,50-200,Data Scientist
+STU150,Diya Singh,32,Cloud Computing,"html&css,DataAnalysis",Advanced,6 weeks,Interactive,200+,Software Engineer
+STU151,Ishaan Gupta,30,"Machine Learning,Game Development","PostgreSQL,react",Advanced,12 weeks,Video,0-50,Cybersecurity Analyst
+STU152,Aarav Nair,24,Data Science,"data analysis,React,ML",Intermediate,quarter,Video,0-50,Cloud Engineer
+STU153,Krishna Patel,21,"Blockchain,IoT,Cybersecurity","DataAnalysis,sql,Py",Beginner,90 days,Hands-on,Free,Cybersecurity Analyst
+STU015,Aarav Patel,29,Web Development,"Data Analytics,ReactJS,JS,HTML",Intermediate,12 weeks,Hands-on,0-50,Game Developer
+STU155,Shaurya Mehta,30,IoT,"ReactJS,Microsoft Excel",Beginner,quarter,Hands-on,50-200,Game Developer
+STU016,Ishaan Khan,33,"Blockchain,Cybersecurity,Web Development","MS Excel,Machine Learning",Intermediate,90 days,Video,200+,Cybersecurity Analyst
+STU157,Diya Joshi,20,"Cybersecurity,IoT","excel,PostgreSQL",Advanced,12 weeks,Video,50-200,Full Stack Developer
+STU158,Reyansh Nair,23,"IoT,Cloud Computing,Game Development","Data Analysis,JavaScript,excel",Beginner,self-paced,Hands-on,50-200,Game Developer
+STU159,Arjun Sharma,33,AI,"DataAnalysis,javascript",Beginner,6 weeks,Text,0-50,Game Developer
+STU160,Krishna Singh,20,"Game Development,Mobile Apps","Sql,Microsoft Excel,html&css",Advanced,3 months,Interactive,200+,DevOps Engineer
+STU020,Vivaan Iyer,28,,"html&css,React.js",Advanced,3 months,Hands-on,50-200,AI Researcher
+STU162,Shaurya Nair,31,"IoT,Cloud Computing","machine learning,HTML/CSS",Intermediate,3 months,,50-200,ML Engineer
+STU163,Krishna Joshi,26,"IoT,Web Development,Machine Learning","js,Python programming,HTML,MachineLearning",Advanced,6 weeks,Interactive,200+,Data Scientist
+STU164,Anika Iyer,25,"Mobile Apps,AI,Machine Learning","Python programming,Data Analytics",Intermediate,6 weeks,Text,200+,Data Scientist
+STU165,Krishna Nair,18,"Cybersecurity,IoT","Python programming,excel,data analysis,js",Beginner,quarter,Video,0-50,Full Stack Developer
+STU166,Krishna Singh,33,"Cybersecurity,Mobile Apps,Web Development","html&css,Py",Beginner,self-paced,Hands-on,200+,Game Developer
+STU167,Sai Iyer,34,Mobile Apps,"Python,machine learning",Beginner,3 months,Hands-on,200+,DevOps Engineer
+STU168,Ira Nair,34,Cloud Computing,"excel,html,react,Sql",Intermediate,90 days,Hands-on,50-200,Game Developer
+STU169,Arjun Iyer,19,"Cybersecurity,Cloud Computing,IoT","MySQL,data analysis",Intermediate,self-paced,Video,Free,ML Engineer
+STU170,Anika Joshi,32,"Web Development,Machine Learning","React.js,html,Data Analysis,machine learning",Beginner,self-paced,Video,50-200,Full Stack Developer
+STU171,Diya Khan,31,"IoT,Data Science","DataAnalysis,Python3,javascript",Beginner,12 weeks,Video,50-200,DevOps Engineer
+STU172,Shaurya Sharma,34,"Mobile Apps,Data Science,Game Development","excel,sql,Python programming,data analysis",Beginner,quarter,Video,200+,Cloud Engineer
+STU173,Anaya Singh,32,"AI,IoT,Data Science","Machine Learning,PostgreSQL",Advanced,12 weeks,Video,Free,AI Researcher
+STU174,Vivaan Sharma,25,"Data Science,Blockchain","Dtaa Science,Pythn",,3 months,Interactive,Free,Cloud Engineer
+STU175,Ishaan Patel,19,Web Development,"Py,SQL,ReactJS,css",Advanced,3 months,Text,50-200,Data Scientist
+STU176,Meera Khan,21,"Machine Learning,Cybersecurity,Data Science","Python programming,React.js",Beginner,3 months,Interactive,Free,Cloud Engineer
+STU177,Sara Mehta,35,"Cybersecurity,AI","PostgreSQL,excel,html,react",Beginner,90 days,Video,Free,Software Engineer
+STU178,Sara Gupta,18,Blockchain,"react,MySQL,DataAnalysis,python",Beginner,90 days,Interactive,Free,Cybersecurity Analyst
+STU179,Diya Mehta,21,Machine Learning,"Machine Learning,React.js,Microsoft Excel,MySQL",Beginner,90 days,Hands-on,200+,DevOps Engineer
+STU180,Kavya Patel,30,IoT,"Py,ML,React.js,JS",Beginner,self-paced,Text,50-200,Data Scientist
+STU181,Anaya Patel,21,AI,"Excel,Data Analytics",Advanced,self-paced,Text,Free,DevOps Engineer
+STU182,Kavya Khan,20,"Blockchain,Web Development,Data Science","css,Excel,React.js",Intermediate,self-paced,Text,200+,Game Developer
+STU183,Ishaan Mehta,21,"Cybersecurity,Mobile Apps,Blockchain","PYTHON,DataAnalysis,React.js",Beginner,6 weeks,Text,50-200,Full Stack Developer
+STU184,Ira Reddy,20,Data Science,Javscript,Beginner,12 weeks,Interactive,50-200,ML Engineer
+STU185,Anika Gupta,20,Cybersecurity,"Data Analysis,excel,Python",Beginner,quarter,Video,200+,AI Researcher
+STU186,Anika Reddy,23,"Blockchain,Machine Learning","excel,M.L.,Data Analysis,html",Advanced,3 months,,200+,Game Developer
+STU187,Diya Khan,21,AI,"Data Analysis,machine learning",Beginner,self-paced,Hands-on,200+,Cloud Engineer
+STU188,Kavya Iyer,26,"Blockchain,Mobile Apps","CSS,Java Script,React.js,Data Analytics",Intermediate,3 months,Interactive,Free,Software Engineer
+STU189,Sai Mehta,31,"Mobile Apps,Data Science,Machine Learning","MySQL,JS,Data Analysis",Beginner,6 weeks,Text,200+,ML Engineer
+STU190,Vivaan Joshi,23,"IoT,Mobile Apps","html,react,MS Excel,machine learning",Intermediate,quarter,Text,Free,Game Developer
+STU191,Sai Joshi,26,Web Development,"Data Analysis,JS",Intermediate,6 weeks,Video,50-200,AI Researcher
+STU192,Reyansh Joshi,18,"Web Development,Blockchain","SQL,ML,python,data analysis",Beginner,12 weeks,Video,50-200,ML Engineer
+STU193,Ira Reddy,31,"Machine Learning,Web Development,Cybersecurity","Python3,html&css,sql,Java Script",Beginner,12 weeks,Video,200+,
+STU194,Vivaan Joshi,28,Machine Learning,Machne Learning,Advanced,12 weeks,Hands-on,50-200,ML Engineer
+STU195,Myra Iyer,30,"Game Development,Machine Learning,Blockchain","C++!!,SQL##",Beginner,12 weeks,Hands-on,200+,DevOps Engineer
+STU196,Myra Sharma,19,"AI,Cybersecurity","html&css,javascript,Microsoft Excel,machine learning",Advanced,90 days,Hands-on,0-50,Data Scientist
+STU197,Aanya Gupta,24,"Blockchain,IoT",SQl,Advanced,12 weeks,Video,200+,Software Engineer
+STU198,Aditya Nair,27,"AI,Blockchain,Game Development","data analysis,ML",Beginner,90 days,Text,Free,Full Stack Developer
+STU199,Anaya Khan,18,Data Science,"React,python,PostgreSQL,data analysis",,self-paced,Video,Free,Cybersecurity Analyst
+STU200,Shaurya Nair,23,"Blockchain,Data Science,Game Development","Excel,HTML,ReactJS,SQL",Intermediate,3 months,Interactive,200+,Full Stack Developer
+STU201,Reyansh Reddy,21,"Data Science,Mobile Apps,IoT","ML,HTML",Advanced,90 days,Video,50-200,ML Engineer
+STU202,Arjun Khan,18,Cloud Computing,"sql,css,js",Advanced,6 weeks,Video,Free,Software Engineer
+STU203,Riya Patel,22,"Cloud Computing,IoT","Data Analytics,html",Advanced,6 weeks,Video,0-50,Cloud Engineer
+STU204,Aditya Gupta,34,,"DataAnalysis,PostgreSQL",Intermediate,self-paced,Video,0-50,DevOps Engineer
+STU205,Vivaan Iyer,23,"IoT,Blockchain","React,MS Excel",Advanced,90 days,Video,Free,DevOps Engineer
+STU206,Aditya Singh,24,,"React,Machine Learning,Microsoft Excel",Intermediate,90 days,Interactive,Free,ML Engineer
+STU207,Shaurya Khan,30,Cloud Computing,"JavaScript,HTML/CSS,MS Excel",,12 weeks,Hands-on,200+,ML Engineer
+STU208,Anaya Singh,31,"Cloud Computing,Blockchain","Java Script,Data Analytics",Intermediate,90 days,Interactive,200+,Data Scientist
+STU209,Anaya Nair,28,"IoT,Data Science,Web Development","JavaScript,html,excel,React",Advanced,90 days,Interactive,200+,Software Engineer
+STU210,Reyansh Iyer,26,"AI,Mobile Apps,Game Development","Machine Learning,data analysis,ReactJS",Intermediate,quarter,Video,200+,ML Engineer
+STU211,Arjun Mehta,19,"AI,Cloud Computing,IoT","HTML/CSS,ReactJS,Sql",Intermediate,3 months,Interactive,Free,Web Developer
+STU212,Myra Joshi,25,"Web Development,IoT","Python,MachineLearning",Beginner,quarter,Hands-on,0-50,Cybersecurity Analyst
+STU213,Kavya Iyer,22,"Machine Learning,Blockchain","html&css,React,Python programming",Advanced,3 months,Hands-on,200+,Cybersecurity Analyst
+STU214,Arjun Sharma,28,AI,"ML,Python3",Beginner,12 weeks,Video,0-50,Game Developer
+STU215,Aditya Iyer,35,"Game Development,IoT","MachineLearning,Py",Advanced,90 days,Hands-on,0-50,Full Stack Developer
+STU216,Ishaan Singh,34,Cloud Computing,"PostgreSQL,excel,ReactJS,data analysis",Advanced,self-paced,Video,200+,DevOps Engineer
+STU217,Aditya Mehta,21,,"Excel,data analysis,html&css,js",Advanced,quarter,Text,Free,Game Developer
+STU218,Aanya Sharma,33,"Cybersecurity,Machine Learning","MS Excel,React.js",Beginner,self-paced,Hands-on,0-50,Data Scientist
+STU219,Shaurya Sharma,20,blahblah,"sql,CSS,DataAnalysis,ReactJS",Intermediate,quarter,Hands-on,0-50,Software Engineer
+STU220,Ishaan Khan,18,"Cloud Computing,IoT","Data Analytics,Sql",Intermediate,90 days,Hands-on,Free,Cybersecurity Analyst
+STU221,Reyansh Singh,19,"IoT,Web Development","MS Excel,Python3,React.js,Machine Learning",Intermediate,6 weeks,Hands-on,50-200,AI Researcher
+STU222,Krishna Joshi,18,"Cloud Computing,Mobile Apps","data analysis,MachineLearning,Py",,3 months,Video,200+,AI Researcher
+STU223,Meera Iyer,20,"Blockchain,Machine Learning,Game Development","Java Script,sql,Machine Learning",Advanced,6 weeks,Text,50-200,DevOps Engineer
+STU224,Riya Singh,19,Data Science,"Data Analysis,MySQL,Excel",Intermediate,3 months,Interactive,50-200,Game Developer
+STU225,Vivaan Joshi,18,,"html&css,DataAnalysis,JS",,3 months,Hands-on,200+,Software Engineer
+STU226,Anaya Singh,25,"Cybersecurity,Blockchain,Cloud Computing","Data Analytics,ReactJS,python,JavaScript",Advanced,6 weeks,Hands-on,0-50,Cloud Engineer
+STU227,Myra Mehta,32,AI,"js,M.L.,data analysis,python",Intermediate,self-paced,Video,0-50,Game Developer
+STU228,Meera Iyer,27,"Cloud Computing,Web Development","Machine Learning,ReactJS,Excel,DataAnalysis",Beginner,self-paced,Video,50-200,DevOps Engineer
+STU229,Meera Khan,21,"Mobile Apps,Game Development","react,Python programming,M.L.",Advanced,quarter,Text,Free,
+STU230,Vivaan Khan,34,Game Development,"python,JavaScript,react,Microsoft Excel",Beginner,quarter,Text,200+,Web Developer
+STU231,Reyansh Khan,28,,"MachineLearning,css,react",Intermediate,3 months,Text,50-200,DevOps Engineer
+STU232,Aanya Nair,25,"Cybersecurity,Web Development","MySQL,react,Excel",Beginner,12 weeks,Interactive,0-50,Web Developer
+STU233,Ishaan Singh,32,"IoT,Web Development","MS Excel,Data Analytics,M.L.",Advanced,quarter,,50-200,AI Researcher
+STU234,Ira Joshi,28,"Game Development,Mobile Apps,Blockchain","Py,React",Advanced,self-paced,Video,200+,Full Stack Developer
+STU235,Vihaan Joshi,18,"IoT,Cloud Computing","Microsoft Excel,Python programming",Advanced,3 months,Video,Free,Full Stack Developer
+STU236,Vivaan Singh,35,,"PostgreSQL,Data Analysis",Advanced,12 weeks,Interactive,0-50,Software Engineer
+STU237,Myra Gupta,19,"Machine Learning,Game Development,Web Development","ReactJS,html&css,ML,Java Script",Beginner,6 weeks,Text,Free,Cybersecurity Analyst
+STU238,Arjun Mehta,21,"Game Development,AI","MySQL,ML,JavaScript",Beginner,3 months,Hands-on,0-50,Web Developer
+STU239,Shaurya Mehta,35,"IoT,Blockchain,Cybersecurity","Sql,DataAnalysis,Py",Beginner,6 weeks,Text,Free,ML Engineer
+STU240,Aarav Iyer,22,"Cloud Computing,Cybersecurity,AI","ReactJS,machine learning",Beginner,self-paced,Text,50-200,Game Developer
+STU241,Vivaan Gupta,20,"AI,Cybersecurity","Excel,python,html&css",Intermediate,12 weeks,Text,0-50,Game Developer
+STU242,Sara Nair,34,"Blockchain,Web Development","Python3,SQL,ML,React.js",Advanced,90 days,Text,Free,DevOps Engineer
+STU243,Anaya Patel,30,"Machine Learning,Mobile Apps,Web Development","data analysis,react,Java Script,sql",Advanced,6 weeks,Video,50-200,Software Engineer
+STU244,Aarav Sharma,30,IoT,"PYTHON,react,js,Data Analytics",Advanced,3 months,Hands-on,Free,Cybersecurity Analyst
+STU245,Arjun Khan,23,"Data Science,Blockchain","HTML,Data Analysis,MySQL,MS Excel",Advanced,self-paced,Text,0-50,DevOps Engineer
+STU246,Vivaan Nair,34,"Cloud Computing,Web Development","M.L.,Microsoft Excel,HTML/CSS",Beginner,3 months,Video,200+,Cybersecurity Analyst
+STU247,Meera Nair,31,"Data Science,Machine Learning","data analysis,python,Machine Learning",Beginner,quarter,Hands-on,50-200,Cybersecurity Analyst
+STU248,Krishna Khan,27,Mobile Apps,"Pythn,Datta Analysis",Intermediate,3 months,Video,200+,ML Engineer
+STU249,Meera Gupta,18,Machine Learning,"MS Excel,React.js",Intermediate,90 days,Interactive,0-50,AI Researcher
+STU250,Meera Patel,34,Cloud Computing,"Machine Learning,MS Excel,html&css,javascript",Beginner,12 weeks,Hands-on,Free,Cybersecurity Analyst
+STU251,Aditya Sharma,29,"Cybersecurity,IoT","Data Analytics,Machine Learning,JavaScript",Intermediate,90 days,Text,Free,Web Developer
+STU252,Arjun Singh,29,"Game Development,Data Science,Cloud Computing","M.L.,SQL,PYTHON,html",Beginner,self-paced,Video,50-200,Cybersecurity Analyst
+STU253,Arjun Reddy,35,"Mobile Apps,Game Development","Microsoft Excel,js",Intermediate,6 weeks,Interactive,0-50,Cloud Engineer
+STU254,Aditya Singh,33,"Cloud Computing,AI","MySQL,MS Excel,Java Script",Beginner,12 weeks,Interactive,200+,
+STU255,Ira Sharma,32,"Web Development,Data Science","Java Script,M.L.,Excel",Intermediate,6 weeks,,50-200,DevOps Engineer
+STU256,Shaurya Patel,32,"Game Development,Web Development,Data Science","M.L.,html,Sql",Advanced,quarter,Hands-on,50-200,Cloud Engineer
+STU257,Sara Patel,21,"Blockchain,Cloud Computing,Data Science","sql,Excel,Python programming,HTML/CSS",Advanced,quarter,Hands-on,Free,DevOps Engineer
+STU258,Shaurya Mehta,33,Mobile Apps,"MachineLearning,MS Excel,CSS",Advanced,self-paced,Hands-on,Free,Web Developer
+STU259,Sai Iyer,20,AI,"HTML,DataAnalysis,PYTHON",Beginner,quarter,Video,0-50,Full Stack Developer
+STU260,Aarav Sharma,35,"Mobile Apps,Web Development,Game Development","JavaScript,data analysis",Beginner,self-paced,Text,200+,Cloud Engineer
+STU261,Riya Iyer,25,Blockchain,"excel,js,ML,HTML",Beginner,quarter,Hands-on,Free,Full Stack Developer
+STU262,Anaya Singh,28,"AI,Mobile Apps,Data Science","Python,Java Script,css",Advanced,90 days,Interactive,0-50,AI Researcher
+STU263,Sai Sharma,31,"Game Development,Data Science","Excel,html,ReactJS,Data Analytics",Intermediate,6 weeks,Video,0-50,Cybersecurity Analyst
+STU264,Diya Joshi,25,"Game Development,IoT,Mobile Apps","Data Analytics,React",Intermediate,90 days,Video,Free,Full Stack Developer
+STU265,Kavya Nair,31,Cloud Computing,"python,Data Analytics,JavaScript",Intermediate,3 months,Interactive,Free,DevOps Engineer
+STU266,Kavya Gupta,24,"Game Development,IoT","Data Analytics,M.L.",Beginner,90 days,Interactive,Free,Data Scientist
+STU267,Diya Patel,32,Cloud Computing,"Python,DataAnalysis,M.L.",Intermediate,90 days,Interactive,Free,Cloud Engineer
+STU268,Vivaan Khan,35,"Game Development,Machine Learning,IoT","Excel,Py,M.L.",Intermediate,3 months,Hands-on,50-200,Full Stack Developer
+STU269,Vivaan Khan,24,Web Development,"Data Analysis,Microsoft Excel",Intermediate,6 weeks,Text,Free,AI Researcher
+STU270,Krishna Sharma,29,Cybersecurity,"SQL,Machine Learning,React",Beginner,12 weeks,Video,Free,Game Developer
+STU271,Ira Singh,23,Web Development,"javascript,MachineLearning",Intermediate,3 months,Text,200+,Cybersecurity Analyst
+STU272,Vivaan Iyer,22,"IoT,Cloud Computing,Machine Learning","React.js,M.L.,Py",Advanced,3 months,Hands-on,200+,Software Engineer
+STU273,Aarav Patel,23,"Machine Learning,Mobile Apps,Game Development","React.js,html&css",Beginner,self-paced,Interactive,Free,Software Engineer
+STU274,Sai Sharma,29,Game Development,"html&css,Data Analysis,SQL",Advanced,self-paced,Interactive,0-50,Software Engineer
+STU275,Vivaan Khan,34,"Mobile Apps,Cybersecurity","Excel,Machine Learning",Beginner,self-paced,Hands-on,0-50,DevOps Engineer
+STU276,Reyansh Singh,20,Game Development,"ML,SQL,Microsoft Excel",Intermediate,6 weeks,Hands-on,200+,Cloud Engineer
+STU277,Vihaan Iyer,26,"AI,Mobile Apps","Python,html,Microsoft Excel",Intermediate,3 months,Text,0-50,Web Developer
+STU278,Diya Reddy,18,Cloud Computing,"Microsoft Excel,react,ML",Advanced,12 weeks,Interactive,0-50,ML Engineer
+STU279,Arjun Joshi,35,"Blockchain,Mobile Apps,IoT","excel,react,Sql,js",Beginner,12 weeks,Interactive,50-200,Full Stack Developer
+STU280,Vihaan Sharma,32,"Mobile Apps,Cybersecurity","Py,excel,javascript",Advanced,3 months,Interactive,200+,Cloud Engineer
+STU281,Myra Reddy,20,"Cloud Computing,Data Science,IoT","MySQL,html&css",Advanced,12 weeks,Text,50-200,Data Scientist
+STU282,Myra Mehta,25,Mobile Apps,"css,js,ML",Beginner,quarter,Text,50-200,Data Scientist
+STU283,Vihaan Nair,26,Data Science,"excel,Data Analytics,CSS,python",Advanced,self-paced,Hands-on,Free,Game Developer
+STU284,Aanya Nair,32,"Mobile Apps,Blockchain","data analysis,M.L.",Beginner,self-paced,Text,Free,Data Scientist
+STU285,Shaurya Reddy,27,Machine Learning,"JavaScript,python,Data Analysis",Intermediate,12 weeks,Video,50-200,Cybersecurity Analyst
+STU286,Anaya Reddy,20,"Data Science,Game Development,AI","data analysis,sql,Microsoft Excel,ML",Advanced,90 days,Hands-on,200+,Game Developer
+STU287,Sara Reddy,34,AI,"js,Data Analysis",Advanced,quarter,,0-50,Cybersecurity Analyst
+STU288,Riya Joshi,23,"Web Development,AI,Data Science","Python programming,data analysis,sql,css",Advanced,6 weeks,Video,50-200,Software Engineer
+STU289,Aarav Singh,21,"Game Development,Mobile Apps,AI","M.L.,js,React",Advanced,6 weeks,Text,50-200,Software Engineer
+STU290,Krishna Khan,33,"Mobile Apps,IoT","React.js,MS Excel,javascript,data analysis",Intermediate,6 weeks,Video,50-200,ML Engineer
+STU291,Krishna Mehta,27,"Data Science,Cybersecurity,Machine Learning","Machine Learning,data analysis,excel",,quarter,Hands-on,200+,AI Researcher
+STU292,Ishaan Reddy,34,Game Development,"React,CSS,Py",Beginner,6 weeks,Hands-on,0-50,ML Engineer
+STU293,Ira Iyer,18,"Cloud Computing,IoT,Cybersecurity","React.js,PYTHON,machine learning",Advanced,6 weeks,Interactive,0-50,Cybersecurity Analyst
+STU294,Meera Patel,22,,"M.L.,DataAnalysis,sql,HTML",Advanced,6 weeks,Video,Free,Cybersecurity Analyst
+STU295,Vivaan Nair,21,IoT,"Excel,Sql,python",Beginner,90 days,Video,0-50,Data Scientist
+STU296,Riya Patel,20,"Blockchain,Game Development,Cybersecurity","data analysis,Excel",Advanced,12 weeks,Text,50-200,Software Engineer
+STU297,Reyansh Joshi,24,"Mobile Apps,Cybersecurity,Game Development","sql,HTML",Beginner,quarter,,200+,AI Researcher
+STU298,Riya Iyer,28,"AI,Web Development","JS,Data Analytics,MS Excel",Intermediate,6 weeks,Interactive,Free,Cloud Engineer
+STU299,Meera Gupta,25,Game Development,"MySQL,Data Analysis,React",Beginner,3 months,Interactive,Free,Full Stack Developer
+STU300,Aditya Sharma,22,"Blockchain,Data Science,IoT","MachineLearning,Excel,data analysis,JavaScript",Intermediate,6 weeks,Text,50-200,Game Developer
+STU301,Riya Mehta,18,Mobile Apps,"MS Excel,Data Analysis",Beginner,6 weeks,Interactive,200+,Cloud Engineer
+STU302,Vivaan Joshi,30,,"react,excel",Beginner,6 weeks,Video,Free,Cloud Engineer
+STU303,Anika Joshi,21,Cybersecurity,"PYTHON,MySQL,CSS",Intermediate,3 months,Text,200+,AI Researcher
+STU304,Aanya Khan,24,"Data Science,Game Development","Excel,MachineLearning",Intermediate,90 days,Text,Free,Cloud Engineer
+STU305,Anaya Gupta,26,"Blockchain,Machine Learning","data analysis,ReactJS,M.L.",Advanced,90 days,Interactive,Free,Cybersecurity Analyst
+STU306,Anika Nair,5,"Blockchain,Web Development,Cloud Computing","js,Excel,react",Intermediate,self-paced,Interactive,200+,Data Scientist
+STU307,Vivaan Patel,22,"Mobile Apps,Data Science","Excel,MySQL",,12 weeks,Hands-on,0-50,DevOps Engineer
+STU308,Arjun Sharma,24,Machine Learning,"javascript,machine learning,css",Intermediate,quarter,Hands-on,200+,Cloud Engineer
+STU309,Aanya Nair,27,"Blockchain,Cybersecurity,Cloud Computing","  Python  ,Java@Script",Beginner,self-paced,Interactive,200+,Full Stack Developer
+STU310,Anaya Iyer,27,Mobile Apps,"SQL,MachineLearning",Beginner,quarter,Interactive,200+,Software Engineer
+STU311,Shaurya Singh,26,"Cybersecurity,Cloud Computing,Game Development","js,MS Excel",Advanced,self-paced,,200+,Web Developer
+STU312,Diya Patel,28,"Cloud Computing,IoT,Mobile Apps","Data Analysis,react,Java Script",Advanced,6 weeks,Text,0-50,Game Developer
+STU313,Aarav Iyer,20,"Blockchain,Game Development","PostgreSQL,DataAnalysis,Microsoft Excel,Java Script",Beginner,90 days,Hands-on,50-200,Web Developer
+STU314,Aditya Nair,32,"Cybersecurity,IoT,Cloud Computing","css,ReactJS,Microsoft Excel,Data Analysis",Beginner,quarter,Video,0-50,Full Stack Developer
+STU315,Anaya Mehta,27,"AI,Cybersecurity","css,react",Intermediate,6 weeks,Text,0-50,Full Stack Developer
+STU316,Ira Singh,35,Cloud Computing,Pythn,Intermediate,self-paced,Text,50-200,Web Developer
+STU317,Arjun Reddy,32,"Cloud Computing,Blockchain,AI","Data Analytics,Excel,Java Script",Intermediate,6 weeks,Interactive,50-200,Web Developer
+STU318,Ishaan Sharma,34,"Web Development,Blockchain","MS Excel,ReactJS,data analysis",Unknown,3 months,Video,0-50,AI Researcher
+STU319,Sara Reddy,29,"Mobile Apps,Web Development,Game Development","data analysis,Excel,React.js,html",Intermediate,quarter,Text,Free,Cloud Engineer
+STU320,Anaya Singh,18,"Cybersecurity,AI","HTML/CSS,PYTHON",Advanced,3 months,Interactive,Free,AI Researcher
+STU321,Meera Reddy,34,Data Science,"MachineLearning,DataAnalysis",Intermediate,90 days,Text,50-200,Web Developer
+STU322,Ishaan Mehta,25,"Web Development,Game Development","Data Analytics,MachineLearning",Beginner,3 months,Video,50-200,DevOps Engineer
+STU323,Anika Nair,29,"Cloud Computing,Mobile Apps","css,Py,MySQL",Beginner,quarter,Text,200+,Game Developer
+STU324,Arjun Reddy,29,"Machine Learning,Mobile Apps,Cybersecurity","data analysis,MS Excel,M.L.,js",Beginner,self-paced,Interactive,0-50,Cloud Engineer
+STU325,Ira Gupta,19,"Cloud Computing,IoT,AI","CSS,Python,React.js,MachineLearning",Advanced,6 weeks,Interactive,200+,Full Stack Developer
+STU326,Anika Patel,28,"Mobile Apps,Cloud Computing","react,Sql,DataAnalysis,JavaScript",Beginner,6 weeks,Hands-on,200+,Game Developer
+STU327,Aarav Mehta,30,"Machine Learning,Web Development,Cloud Computing","CSS,React.js,Machine Learning",Intermediate,self-paced,,200+,Cloud Engineer
+STU328,Arjun Iyer,22,Web Development,"PYTHON,Data Analytics,Java Script,React",Beginner,6 weeks,Interactive,50-200,Data Scientist
+STU329,Kavya Reddy,31,"Machine Learning,Cloud Computing","Data Analysis,PostgreSQL,Python programming,Machine Learning",Intermediate,90 days,Hands-on,200+,Cybersecurity Analyst
+STU330,Ira Khan,22,"Machine Learning,IoT,Data Science","PostgreSQL,excel,DataAnalysis",Advanced,self-paced,Interactive,0-50,AI Researcher
+STU331,Myra Gupta,29,Mobile Apps,"html&css,js",Advanced,90 days,Hands-on,Free,Data Scientist
+STU332,Diya Khan,31,"AI,Web Development,Machine Learning","sql,React.js",Advanced,12 weeks,Hands-on,50-200,Web Developer
+STU333,Ira Mehta,18,"Cybersecurity,Data Science,Game Development","Excel,js,Machine Learning,HTML/CSS",Advanced,6 weeks,Video,Free,Cloud Engineer
+STU334,Kavya Iyer,26,"IoT,Mobile Apps","Sql,Microsoft Excel",Intermediate,quarter,Interactive,50-200,AI Researcher
+STU335,Vivaan Sharma,29,,"Sql,javascript,MachineLearning",Beginner,12 weeks,Hands-on,0-50,ML Engineer
+STU336,Diya Mehta,34,Cloud Computing,"Data Analysis,JS,PostgreSQL",Advanced,12 weeks,Hands-on,50-200,Web Developer
+STU337,Shaurya Reddy,25,"Web Development,Cloud Computing,IoT","css,Java Script",Advanced,90 days,Interactive,Free,Cloud Engineer
+STU338,Aanya Patel,22,"Machine Learning,Cloud Computing","Data Analysis,SQL,machine learning,ReactJS",Beginner,6 weeks,Interactive,50-200,AI Researcher
+STU023,Myra Nair,35,"Cloud Computing,Game Development,Web Development","Data Analysis,react,Excel",Beginner,90 days,Video,200+,Cloud Engineer
+STU340,Aanya Nair,24,Cloud Computing,"sql,Machine Learning",Beginner,self-paced,Hands-on,200+,Full Stack Developer
+STU341,Anika Sharma,29,Machine Learning,"javascript,React.js,SQL,HTML/CSS",,12 weeks,Text,200+,DevOps Engineer
+STU342,Krishna Nair,31,Cybersecurity,"Py,react",Intermediate,quarter,Text,Free,Cloud Engineer
+STU343,Krishna Joshi,35,"AI,Mobile Apps","Data Analysis,Py,ReactJS",Advanced,6 weeks,Interactive,0-50,Cybersecurity Analyst
+STU344,Sai Khan,23,Blockchain,"html,javascript,Microsoft Excel,python",Beginner,self-paced,Text,0-50,Cybersecurity Analyst
+STU345,Sai Nair,35,Web Development,"javascript,React,sql",Beginner,90 days,Interactive,0-50,ML Engineer
+STU346,Aditya Iyer,33,AI,"Excel,M.L.,javascript",Intermediate,6 weeks,Interactive,200+,AI Researcher
+STU347,Kavya Mehta,20,"Machine Learning,Web Development","Python programming,html,MySQL",Intermediate,self-paced,Video,50-200,Data Scientist
+STU348,Aarav Nair,29,"Machine Learning,IoT,Mobile Apps","Data Analysis,Python,javascript,MySQL",Beginner,12 weeks,Interactive,50-200,DevOps Engineer
+STU349,Ira Sharma,21,Data Science,"Java Script,data analysis,PYTHON,ML",Intermediate,quarter,,50-200,Data Scientist
+STU350,Ira Sharma,19,Blockchain,"MS Excel,react",Advanced,self-paced,Text,50-200,AI Researcher
+STU351,Sai Joshi,33,"Machine Learning,AI","React,data analysis",Advanced,3 months,Text,Free,Cybersecurity Analyst
+STU352,Aditya Patel,29,"AI,Web Development,IoT","MS Excel,HTML/CSS",Intermediate,quarter,Hands-on,200+,Software Engineer
+STU353,Arjun Reddy,23,,"Excel,Sql,M.L.,html&css",Beginner,90 days,Interactive,0-50,Software Engineer
+STU354,Krishna Mehta,32,"Machine Learning,Cybersecurity,Web Development","data analysis,JS",Advanced,12 weeks,,50-200,Cloud Engineer
+STU355,Aarav Singh,23,"Blockchain,Cloud Computing","HTML/CSS,Microsoft Excel,Python,MachineLearning",Advanced,90 days,Video,200+,Cloud Engineer
+STU356,Shaurya Joshi,29,Cybersecurity,"excel,css",,6 weeks,Hands-on,200+,Cloud Engineer
+STU357,Ira Iyer,22,"Data Science,Mobile Apps","excel,css",Advanced,90 days,Interactive,Free,Cybersecurity Analyst
+STU358,Vivaan Patel,21,,"html,Sql,DataAnalysis,JS",Advanced,quarter,Video,50-200,Data Scientist
+STU359,Ishaan Patel,26,"Mobile Apps,Blockchain","Python programming,HTML/CSS,ReactJS",Beginner,quarter,Interactive,50-200,AI Researcher
+STU360,Shaurya Patel,33,"AI,IoT,Data Science","Excel,Data Analytics,ML",Advanced,3 months,Video,Free,Full Stack Developer
+STU361,Riya Sharma,29,"Blockchain,Data Science,Web Development","MachineLearning,data analysis,js",Advanced,90 days,Hands-on,50-200,Cybersecurity Analyst
+STU362,Myra Nair,22,"Blockchain,Web Development,Game Development","JS,ReactJS,Data Analysis",Beginner,90 days,Text,200+,AI Researcher
+STU363,Anika Khan,32,"AI,Mobile Apps","SQL,ReactJS,excel,html",Advanced,self-paced,Video,0-50,DevOps Engineer
+STU364,Vihaan Khan,25,"Data Science,Web Development","MySQL,React.js,HTML,Python3",Advanced,90 days,Text,Free,DevOps Engineer
+STU365,Sara Nair,32,"Game Development,Machine Learning","CSS,Excel,Data Analytics,MachineLearning",Beginner,90 days,Hands-on,Free,Full Stack Developer
+STU366,Myra Nair,31,IoT,"Excel,html,machine learning",Advanced,3 months,Hands-on,200+,Software Engineer
+STU367,Kavya Gupta,19,"Data Science,Web Development,IoT","excel,Sql,React.js",Beginner,90 days,,Free,Game Developer
+STU368,Riya Nair,25,Blockchain,"Python3,excel",Advanced,6 weeks,Video,Free,Web Developer
+STU369,Myra Gupta,33,,"Data Analysis,Excel,Python,ReactJS",Advanced,self-paced,Hands-on,0-50,Cloud Engineer
+STU370,Myra Gupta,32,"Game Development,Web Development,AI","Excel,Data Analytics,React",Intermediate,90 days,Interactive,0-50,DevOps Engineer
+STU371,Arjun Reddy,26,Cloud Computing,"js,MS Excel",Advanced,12 weeks,Video,Free,DevOps Engineer
+STU372,Aanya Reddy,21,,"JavaScript,HTML/CSS,SQL,PYTHON",Advanced,self-paced,Text,50-200,Web Developer
+STU373,Anaya Iyer,28,Game Development,"Machine Learning,javascript,ReactJS,Py",Intermediate,90 days,Text,0-50,AI Researcher
+STU374,Vivaan Gupta,21,"Web Development,Cloud Computing","python,Sql",Intermediate,quarter,Interactive,200+,Cybersecurity Analyst
+STU375,Vivaan Mehta,24,Mobile Apps,"MS Excel,Python",Advanced,6 weeks,Video,50-200,Cybersecurity Analyst
+STU376,Arjun Joshi,19,Machine Learning,"css,MS Excel,data analysis,Python",Intermediate,90 days,Video,50-200,DevOps Engineer
+STU377,Arjun Joshi,27,"Cybersecurity,AI,Blockchain","sql,Python programming,DataAnalysis,Microsoft Excel",,6 weeks,Interactive,200+,Cloud Engineer
+STU378,Aditya Mehta,19,"Mobile Apps,Machine Learning","M.L.,html",Advanced,6 weeks,Video,0-50,Data Scientist
+STU379,Vihaan Nair,34,"IoT,Mobile Apps,Cloud Computing","Python,javascript,css",Intermediate,quarter,Video,50-200,Data Scientist
+STU380,Anika Gupta,31,"Machine Learning,Blockchain","PYTHON,excel",Intermediate,quarter,,Free,Software Engineer
+STU381,Riya Iyer,32,"Machine Learning,Blockchain,Cloud Computing","Javascrpt,Javscript",Intermediate,12 weeks,Interactive,200+,Cloud Engineer
+STU382,Kavya Sharma,27,"Mobile Apps,Web Development","Machine Learning,Data Analysis,react,JavaScript",Advanced,quarter,Interactive,50-200,Full Stack Developer
+STU383,Shaurya Iyer,25,Data Science,"MS Excel,Py",Beginner,self-paced,Video,50-200,Software Engineer
+STU384,Vihaan Joshi,27,"Blockchain,IoT","react,excel,SQL,DataAnalysis",Beginner,6 weeks,Interactive,0-50,Game Developer
+STU385,Aditya Singh,32,"Data Science,Cloud Computing,Web Development","react,sql,Data Analysis",Beginner,quarter,Text,50-200,Software Engineer
+STU386,Vihaan Sharma,25,"IoT,Game Development","JS,HTML/CSS,python",Beginner,3 months,Interactive,0-50,Web Developer
+STU387,Aanya Singh,28,"IoT,Cloud Computing,Mobile Apps","DataAnalysis,ReactJS,Sql",Intermediate,self-paced,Text,Free,Software Engineer
+STU388,Aditya Nair,18,"IoT,Machine Learning","JS,machine learning,ReactJS",Advanced,quarter,Text,50-200,Web Developer
+STU389,Krishna Joshi,27,"Web Development,Machine Learning","MS Excel,js",Advanced,90 days,Text,200+,Web Developer
+STU390,Riya Reddy,29,Blockchain,"javascript,Microsoft Excel,Python programming",Beginner,3 months,Video,50-200,Web Developer
+STU391,Reyansh Khan,30,"Cloud Computing,Machine Learning,Cybersecurity","Data Analytics,Sql",Advanced,self-paced,Text,0-50,Game Developer
+STU392,Krishna Iyer,21,Web Development,"machine learning,MS Excel",Advanced,6 weeks,Interactive,50-200,Software Engineer
+STU393,Sara Reddy,25,"Game Development,AI,Blockchain","react,excel",Beginner,quarter,Video,0-50,Data Scientist
+STU394,Shaurya Reddy,19,"AI,Game Development,Cybersecurity","PostgreSQL,Python,css",Beginner,3 months,Text,200+,Data Scientist
+STU395,Anaya Sharma,31,"AI,Blockchain,Data Science","Sql,DataAnalysis",Intermediate,3 months,Hands-on,Free,AI Researcher
+STU396,Kavya Mehta,33,"Cybersecurity,Data Science,Machine Learning","DataAnalysis,ReactJS,html,ML",Intermediate,self-paced,Video,0-50,Data Scientist
+STU397,Anika Sharma,18,Mobile Apps,"MS Excel,HTML",Intermediate,6 weeks,Video,Free,Game Developer
+STU398,Reyansh Singh,31,Machine Learning,"MS Excel,js,HTML/CSS,MySQL",Beginner,12 weeks,Text,0-50,Cybersecurity Analyst
+STU399,Arjun Mehta,26,"IoT,AI","HTML/CSS,python",Beginner,self-paced,Hands-on,50-200,Data Scientist
+STU400,Shaurya Patel,21,,"Microsoft Excel,sql,React,MachineLearning",Advanced,3 months,Hands-on,0-50,Full Stack Developer
+STU401,Vihaan Reddy,35,Data Science,"machine learning,React",Beginner,3 months,Hands-on,Free,AI Researcher
+STU402,Meera Iyer,32,"Data Science,Blockchain","Py,Data Analytics,PostgreSQL",Advanced,6 weeks,Video,0-50,Data Scientist
+STU403,Diya Patel,29,"IoT,Blockchain,Web Development","html&css,ML,React.js",Intermediate,90 days,Video,Free,
+STU404,Aarav Khan,27,"Web Development,Machine Learning","css,machine learning,python,MS Excel",Advanced,12 weeks,Hands-on,50-200,Web Developer
+STU405,Kavya Iyer,28,"Game Development,Blockchain,Cloud Computing","Microsoft Excel,React.js,DataAnalysis,MachineLearning",Intermediate,3 months,Video,0-50,Software Engineer
+STU406,Diya Patel,34,"Web Development,IoT,Data Science","data analysis,Machine Learning,MS Excel,HTML/CSS",Intermediate,12 weeks,Video,200+,Game Developer
+STU407,Kavya Reddy,26,Blockchain,"Data Analytics,MS Excel,Python3,M.L.",Intermediate,12 weeks,Hands-on,Free,Cloud Engineer
+STU408,Myra Singh,22,"Mobile Apps,Data Science","JS,Data Analytics,MS Excel",Beginner,self-paced,Video,Free,DevOps Engineer
+STU409,Meera Gupta,18,"Cloud Computing,Mobile Apps","machine learning,Python programming,Microsoft Excel",Advanced,6 weeks,Video,200+,Web Developer
+STU410,Ishaan Patel,34,Web Development,"MySQL,Python",Beginner,90 days,Interactive,50-200,AI Researcher
+STU411,Myra Patel,200,"Cybersecurity,Cloud Computing","data analysis,Python,ML",Beginner,3 months,Hands-on,200+,DevOps Engineer
+STU412,Kavya Sharma,32,"Web Development,IoT","React,Sql",Intermediate,quarter,Hands-on,0-50,Software Engineer
+STU413,Kavya Reddy,27,,"Data Analytics,Java Script,react,SQL",Intermediate,3 months,Interactive,50-200,ML Engineer
+STU414,Ishaan Singh,30,Data Science,"machine learning,ReactJS,Java Script",Beginner,12 weeks,Text,0-50,Full Stack Developer
+STU415,Aanya Nair,27,Game Development,"react,python,Data Analytics",Advanced,3 months,Hands-on,50-200,Software Engineer
+STU416,Shaurya Sharma,33,"IoT,AI,Game Development","Py,DataAnalysis,Excel",Intermediate,self-paced,Hands-on,0-50,ML Engineer
+STU417,Krishna Singh,34,Game Development,"Java Script,Excel",Advanced,quarter,Interactive,200+,Web Developer
+STU418,Vivaan Gupta,21,,"MySQL,Python programming,Microsoft Excel",Beginner,self-paced,Video,0-50,Cloud Engineer
+STU419,Aditya Patel,24,"Data Science,Game Development","css,Python programming,Java Script",Intermediate,12 weeks,Hands-on,50-200,Game Developer
+STU420,Ishaan Nair,22,"Data Science,Mobile Apps","Java Script,Python3",Beginner,quarter,Video,200+,Game Developer
+STU421,Vihaan Reddy,25,Data Science,"SQL,React.js,javascript",Intermediate,12 weeks,Interactive,Free,AI Researcher
+STU422,Arjun Nair,22,"Mobile Apps,Machine Learning,AI","ReactJS,PostgreSQL",Advanced,self-paced,Text,200+,Game Developer
+STU423,Myra Nair,26,Web Development,"ML,SQL,React,Data Analysis",Advanced,self-paced,Video,Free,Software Engineer
+STU424,Kavya Sharma,32,"Machine Learning,Cloud Computing","React.js,PostgreSQL",,self-paced,Video,0-50,Software Engineer
+STU425,Krishna Nair,18,"Cloud Computing,Mobile Apps","react,python,SQL,js",Advanced,self-paced,Hands-on,50-200,Game Developer
+STU426,Sai Singh,35,Cloud Computing,"javascript,react,ML",Intermediate,12 weeks,Video,200+,Software Engineer
+STU427,Ira Patel,21,"Game Development,Blockchain,IoT","M.L.,react,Python3",Advanced,6 weeks,Text,Free,Software Engineer
+STU428,Aditya Joshi,20,Machine Learning,"js,DataAnalysis",Beginner,quarter,Hands-on,Free,DevOps Engineer
+STU429,Sai Patel,33,"IoT,Cloud Computing,Cybersecurity","Data Analytics,ML,JS",Intermediate,quarter,,Free,Game Developer
+STU430,Ira Khan,26,"IoT,AI,Data Science","CSS,Python3,JavaScript",Intermediate,3 months,Text,200+,DevOps Engineer
+STU431,Krishna Gupta,28,"Web Development,Blockchain","excel,javascript",Advanced,3 months,Text,200+,Cybersecurity Analyst
+STU432,Aanya Mehta,29,"AI,Cloud Computing,Mobile Apps","HTML/CSS,MySQL",Beginner,3 months,Video,Free,AI Researcher
+STU433,Sai Khan,25,"Machine Learning,Data Science,Blockchain","DataAnalysis,html&css",Beginner,quarter,Hands-on,Free,Web Developer
+STU434,Aanya Iyer,34,,"Microsoft Excel,css",Advanced,3 months,,0-50,Web Developer
+STU435,Riya Nair,29,"Machine Learning,Game Development,Blockchain","Excel,react",Advanced,self-paced,Interactive,200+,Web Developer
+STU436,Vivaan Iyer,25,Web Development,"Machine Learning,excel",Advanced,3 months,Text,200+,DevOps Engineer
+STU437,Riya Singh,34,,"excel,Python programming",Beginner,quarter,Hands-on,Free,Software Engineer
+STU438,Anika Mehta,-5,Mobile Apps,"Python3,excel",Intermediate,6 weeks,Text,0-50,Game Developer
+STU439,Diya Khan,20,"Web Development,Cloud Computing","javascript,M.L.,React.js,Excel",Beginner,90 days,Text,Free,Web Developer
+STU440,Ira Mehta,32,"Blockchain,AI","Data Analysis,JavaScript,PYTHON",Beginner,90 days,Interactive,200+,Cloud Engineer
+STU441,Riya Singh,28,"Cloud Computing,AI","Microsoft Excel,HTML",Intermediate,6 weeks,Text,50-200,Cybersecurity Analyst
+STU442,Diya Singh,22,"Web Development,Cloud Computing","MS Excel,Python programming,PostgreSQL,data analysis",Advanced,12 weeks,Text,0-50,AI Researcher
+STU443,Meera Patel,31,Data Science,"Python,javascript",Advanced,quarter,Text,50-200,Software Engineer
+STU444,Diya Sharma,35,"IoT,Machine Learning","JS,PostgreSQL",Intermediate,quarter,Text,0-50,Web Developer
+STU445,Krishna Singh,32,"IoT,Blockchain,AI","React.js,HTML/CSS,Data Analytics,MachineLearning",Beginner,self-paced,Text,Free,Web Developer
+STU446,Ishaan Singh,22,"Cybersecurity,AI,Mobile Apps","Data Analytics,excel,python,HTML",Intermediate,3 months,Text,Free,Web Developer
+STU447,Vivaan Nair,30,"Machine Learning,Cloud Computing","HTML,Excel",Advanced,quarter,Hands-on,0-50,ML Engineer
+STU448,Shaurya Khan,5,Blockchain,"css,MS Excel,Python programming,React",Advanced,quarter,Hands-on,Free,DevOps Engineer
+STU449,Vihaan Mehta,34,"Mobile Apps,Cybersecurity,Data Science","React,MachineLearning,JavaScript,PostgreSQL",Beginner,quarter,Hands-on,Free,Software Engineer
+STU450,Diya Iyer,26,IoT,"MS Excel,CSS,PYTHON",Intermediate,90 days,Video,50-200,Full Stack Developer
+STU451,Shaurya Khan,28,Cybersecurity,"React.js,css",Beginner,6 weeks,Text,Free,Cloud Engineer
+STU452,Reyansh Patel,31,"Game Development,Cloud Computing,Machine Learning","machine learning,Python3,SQL",Beginner,12 weeks,Video,200+,Software Engineer
+STU453,Anaya Khan,18,"Game Development,Mobile Apps,AI","Data Analytics,html&css",Advanced,quarter,Hands-on,Free,Full Stack Developer
+STU454,Kavya Iyer,33,,"python,javascript",Beginner,6 weeks,Interactive,0-50,Software Engineer
+STU455,Vivaan Patel,30,Cloud Computing,"HTML,Python3,excel",Beginner,12 weeks,Video,50-200,ML Engineer
+STU456,Anika Joshi,24,"IoT,Machine Learning,Data Science","MySQL,DataAnalysis,Excel",Intermediate,3 months,Video,50-200,Data Scientist
+STU457,Sara Nair,25,"Web Development,Cybersecurity","JavaScript,Python3,HTML/CSS,excel",Beginner,90 days,Video,200+,Data Scientist
+STU458,Arjun Mehta,26,"Cybersecurity,Blockchain","Microsoft Excel,CSS",Beginner,12 weeks,Interactive,0-50,ML Engineer
+STU459,Sara Sharma,31,"Web Development,Mobile Apps,Game Development","Excel,MySQL",Advanced,quarter,Hands-on,200+,Full Stack Developer
+STU460,Anika Mehta,32,,"python,CSS",Advanced,3 months,Interactive,200+,DevOps Engineer
+STU461,Aarav Sharma,27,,"Data Analysis,html&css,Microsoft Excel",Beginner,12 weeks,Hands-on,0-50,ML Engineer
+STU462,Vivaan Gupta,29,"AI,Blockchain,Web Development","PYTHON,Data Analysis,JS,excel",Beginner,self-paced,Interactive,50-200,ML Engineer
+STU463,Kavya Khan,30,"Cybersecurity,Blockchain,IoT","Python3,Excel,ML,MySQL",Beginner,12 weeks,,50-200,ML Engineer
+STU464,Shaurya Khan,21,,"React,Python,Microsoft Excel,MySQL",Intermediate,quarter,Video,0-50,Cloud Engineer
+STU465,Meera Sharma,22,AI,"excel,sql,MachineLearning,react",Beginner,6 weeks,Video,200+,Full Stack Developer
+STU466,Anaya Reddy,24,Machine Learning,"html,Java Script,Python programming,Data Analytics",Beginner,12 weeks,Text,50-200,Game Developer
+STU026,Arjun Reddy,27,Game Development,"ReactJS,html,Py,JavaScript",Intermediate,quarter,Text,200+,DevOps Engineer
+STU468,Ishaan Joshi,19,"Cybersecurity,Machine Learning,Cloud Computing","CSS,Data Analysis",Intermediate,90 days,Video,50-200,Software Engineer
+STU469,Kavya Iyer,18,"Blockchain,Game Development,Machine Learning","machine learning,python,react,CSS",Beginner,6 weeks,Interactive,Free,Cloud Engineer
+STU470,Aditya Iyer,21,"Cloud Computing,Cybersecurity,Data Science","Javascrpt,Recat",Intermediate,self-paced,Hands-on,0-50,ML Engineer
+STU471,Myra Patel,31,"Game Development,Mobile Apps","React,sql",Advanced,90 days,Video,Free,AI Researcher
+STU472,Kavya Khan,25,"Cybersecurity,Data Science","Sql,ReactJS,JS,DataAnalysis",Beginner,self-paced,Hands-on,Free,Cybersecurity Analyst
+STU473,Riya Mehta,23,"Data Science,IoT,Mobile Apps","Python,JS,Machine Learning",Intermediate,self-paced,Hands-on,Free,Full Stack Developer
+STU474,Vivaan Mehta,27,Game Development,"SQL,React.js,JavaScript",Intermediate,12 weeks,Hands-on,50-200,AI Researcher
+STU475,Vivaan Singh,29,Cloud Computing,"Microsoft Excel,Python3",Intermediate,6 weeks,Text,0-50,Full Stack Developer
+STU476,Riya Singh,21,"AI,Game Development","MS Excel,js,Data Analytics,MySQL",Beginner,3 months,Hands-on,0-50,Data Scientist
+STU477,Aanya Mehta,18,"Blockchain,Game Development,IoT","Data Analytics,Python programming,React",Beginner,3 months,Hands-on,50-200,DevOps Engineer
+STU478,Shaurya Reddy,35,"Data Science,Cloud Computing,IoT","python,MySQL,M.L.,JavaScript",Beginner,self-paced,Hands-on,200+,Cybersecurity Analyst
+STU479,Shaurya Sharma,22,"Cloud Computing,AI,Data Science","Sql,ML",Intermediate,self-paced,Interactive,0-50,DevOps Engineer
+STU480,Anaya Nair,26,"Cloud Computing,Mobile Apps,Web Development","javascript,PostgreSQL,React",Advanced,3 months,Interactive,Free,ML Engineer
+STU481,Aanya Singh,28,Mobile Apps,"Java Script,SQL",Advanced,self-paced,Text,200+,DevOps Engineer
+STU482,Anika Singh,29,asdfgh,"Sql,javascript",Intermediate,3 months,,Free,Game Developer
+STU483,Ishaan Nair,26,Machine Learning,"MachineLearning,MS Excel,JS",Beginner,3 months,Video,Free,Data Scientist
+STU484,Sai Khan,35,Cloud Computing,"Data Analytics,machine learning",Beginner,12 weeks,Interactive,Free,DevOps Engineer
+STU485,Krishna Iyer,26,"Blockchain,AI,Cloud Computing","Python programming,SQL,MachineLearning",Beginner,6 weeks,Hands-on,0-50,ML Engineer
+STU486,Aarav Khan,34,"AI,Mobile Apps","Java Script,html",Intermediate,3 months,Hands-on,0-50,AI Researcher
+STU487,Reyansh Patel,31,IoT,"PYTHON,CSS,Data Analysis",Beginner,self-paced,Interactive,50-200,Cloud Engineer
+STU488,Sara Joshi,33,,"html&css,React.js,PostgreSQL,DataAnalysis",Beginner,90 days,Interactive,200+,Full Stack Developer
+STU489,Anaya Mehta,31,Game Development,"ReactJS,Data Analysis,javascript,Microsoft Excel",Advanced,3 months,Hands-on,Free,AI Researcher
+STU490,Ira Khan,32,Cybersecurity,"ReactJS,SQL",Advanced,3 months,Video,Free,Cloud Engineer
+STU491,Meera Sharma,27,"Cybersecurity,IoT,Web Development","React.js,Sql",Advanced,quarter,Text,0-50,ML Engineer
+STU492,Shaurya Reddy,22,IoT,"React.js,PostgreSQL,css,Excel",Beginner,self-paced,Hands-on,0-50,Data Scientist
+STU493,Anika Gupta,31,blahblah,"sql,javascript,Excel,react",Intermediate,6 weeks,Hands-on,0-50,Web Developer
+STU494,Ishaan Mehta,34,"Machine Learning,Mobile Apps,AI","Data Analytics,Microsoft Excel,machine learning",Beginner,6 weeks,Hands-on,0-50,ML Engineer
+STU495,Shaurya Joshi,35,"Web Development,Blockchain,IoT","react,Data Analysis,javascript,Machine Learning",Beginner,3 months,Interactive,50-200,Cloud Engineer
+STU496,Sai Sharma,20,"Web Development,Blockchain","js,react,SQL",Advanced,quarter,Interactive,0-50,Cybersecurity Analyst
+STU497,Aanya Mehta,26,"Machine Learning,Data Science,Cybersecurity","M.L.,PostgreSQL,data analysis",Beginner,6 weeks,Hands-on,0-50,Cybersecurity Analyst
+STU498,Anika Sharma,20,Game Development,"M.L.,Excel",Intermediate,self-paced,Hands-on,Free,Cloud Engineer
+STU499,Aditya Iyer,18,"Blockchain,Cloud Computing,Data Science","python,JavaScript,React,SQL",Beginner,quarter,Text,50-200,Cybersecurity Analyst
+STU500,Aarav Joshi,21,IoT,"js,ReactJS",Intermediate,90 days,Video,0-50,Cybersecurity Analyst

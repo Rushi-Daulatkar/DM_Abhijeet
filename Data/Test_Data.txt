@@ -1,0 +1,45 @@
+## Test Data Profiles
+
+### **Test Profile 1: AI/ML Beginner** 
+```
+Interests: AI, Machine Learning, Data Science
+Current Skills: Python, Excel
+Skill Level: Beginner
+Career Goal: Data Scientist
+Budget: Free
+Preferred Duration: 12 weeks
+Learning Style: Video
+```
+
+### **Test Profile 2: Web Developer (Intermediate)** 
+```
+Interests: Web Development, Mobile Apps
+Current Skills: JavaScript, React, HTML/CSS
+Skill Level: Intermediate
+Career Goal: Full Stack Developer
+Budget: $50-200
+Preferred Duration: 6 weeks
+Learning Style: Hands-on
+```
+
+### **Test Profile 3: Cybersecurity Enthusiast**
+```
+Interests: Cybersecurity, Cloud Computing
+Current Skills: Python, SQL, Data Analysis
+Skill Level: Intermediate
+Career Goal: Cybersecurity Analyst
+Budget: $200+
+Preferred Duration: Self-paced
+Learning Style: Interactive
+```
+
+### **Test Profile 4: Advanced Data Engineer** 
+```
+Interests: Data Science, Machine Learning, Cloud Computing
+Current Skills: Python, SQL, PostgreSQL, Machine Learning
+Skill Level: Advanced
+Career Goal: ML Engineer
+Budget: $0-50
+Preferred Duration: 12 weeks
+Learning Style: Text
+```
